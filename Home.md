@@ -1,2 +1,2 @@
 Welcome to the jupyter wiki!
-https://github.com/jupyter/jupyter.wiki.git
+https://github.com/jupyter/jupyter/wiki
